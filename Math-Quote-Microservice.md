@@ -75,5 +75,6 @@ Python
     `response = requests.get(url)`
     `response.raise_for_status()`
     `print(response.text)`
+
 `except requests.RequestException as e:`
     `print(f"Failed to retrieve the file: {e}")`
