@@ -69,10 +69,11 @@ Python
 
 `import requests`
 
+`url = "https://microservicecarlos.azurewebsites.net/api/mathquote?"`
+
 `try:`
-    `response = requests.get("[https://microservicecarlos.azurewebsites.net/api/mathquote](https://microservicecarlos.azurewebsites.net/api/mathquote)?")`
-    `response.raise_for_status() `
-    `quote = response.text`
-    `print(f"Received Quote: {quote}")`
-`except requests.exceptions.RequestException as e:`
-    `print(f"Error fetching quote: {e}")`
+    `response = requests.get(url)`
+    `response.raise_for_status()`
+    `print(response.text)`
+`except requests.RequestException as e:`
+    `print(f"Failed to retrieve the file: {e}")`
