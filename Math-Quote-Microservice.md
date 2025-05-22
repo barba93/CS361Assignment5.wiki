@@ -48,17 +48,17 @@ Example Call and Expected Response (Conceptual):
 
 Request:
 
-GET /api/mathquote? HTTP/1.1
-Host: microservicecarlos.azurewebsites.net
+`GET /api/mathquote? HTTP/1.1`
+`Host: microservicecarlos.azurewebsites.net`
 
 Possible Response:
 Code snippet
 
-HTTP/1.1 200 OK
-Content-Type: text/plain; charset=utf-8
-Content-Length: 
+`HTTP/1.1 200 OK`
+`Content-Type: text/plain; charset=utf-8`
+`Content-Length: `
 
-The essence of mathematics lies in its freedom. - Georg Cantor
+`The essence of mathematics lies in its freedom. - Georg Cantor`
 
 Programmatic Handling:
 
@@ -67,12 +67,12 @@ When you receive the response in your code, you will need to read the body of th
 Example (Python using requests):
 Python
 
-import requests
+`import requests`
 
-try:
-    response = requests.get("[https://microservicecarlos.azurewebsites.net/api/mathquote](https://microservicecarlos.azurewebsites.net/api/mathquote)?")
-    response.raise_for_status() 
-    quote = response.text
-    print(f"Received Quote: {quote}")
-except requests.exceptions.RequestException as e:
-    print(f"Error fetching quote: {e}")
+`try:`
+    `response = requests.get("[https://microservicecarlos.azurewebsites.net/api/mathquote](https://microservicecarlos.azurewebsites.net/api/mathquote)?")`
+    `response.raise_for_status() `
+    `quote = response.text`
+    `print(f"Received Quote: {quote}")`
+`except requests.exceptions.RequestException as e:`
+    `print(f"Error fetching quote: {e}")`
