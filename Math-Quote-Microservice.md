@@ -78,3 +78,6 @@ Python
 
 `except requests.RequestException as e:`
     `print(f"Failed to retrieve the file: {e}")`
+
+
+![image](https://github.com/user-attachments/assets/e0bf112c-ceec-4e05-affd-404fd0bdf2d5)
