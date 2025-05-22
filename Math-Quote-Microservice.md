@@ -30,6 +30,7 @@ import requests
 
 response = requests.get("[https://microservicecarlos.azurewebsites.net/api/mathquote](https://microservicecarlos.azurewebsites.net/api/mathquote)?")
 
+```python
 
 Receiving Data
 
