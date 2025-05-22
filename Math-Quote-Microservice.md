@@ -26,9 +26,9 @@ Host: microservicecarlos.azurewebsites.net
 Many programming languages have built-in libraries to make HTTP requests. For example, in Python, you might use the `requests` library:
 
 
-import requests
+`import requests`
 
-response = requests.get("[https://microservicecarlos.azurewebsites.net/api/mathquote](https://microservicecarlos.azurewebsites.net/api/mathquote)?")
+`response = requests.get("[https://microservicecarlos.azurewebsites.net/api/mathquote](https://microservicecarlos.azurewebsites.net/api/mathquote)?")`
 
 
 
