@@ -1,4 +1,3 @@
-Math Quote Microservice
 
 This microservice provides a random quote from a mathematician when you make a simple HTTP GET request.
 
